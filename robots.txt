@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saqlainshakir086-lang.github.io/saqidigitalhub/sitemap.xml
