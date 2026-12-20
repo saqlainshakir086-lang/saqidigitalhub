@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Saqi Digital Hub — Affordable Digital Subscriptions Worldwide</title>
-  <meta name="description" content="Buy affordable Netflix, Spotify Premium, ChatGPT Plus, Canva Pro, CapCut Pro, YouTube Premium, Prime Video &amp; VPN subscriptions worldwide in USD. Instant 5–10 minute WhatsApp delivery via Binance USDT &amp; global payment options." />
+  <title>Saqi Digital Hub</title>
+  <meta name="description" content="Saqi Digital Hub connects you worldwide with affordable streaming, AI, creative, and VPN plans — simple USD pricing, Binance USDT payments, and 5–10 minute WhatsApp activation." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow" />
   <meta name="author" content="Saqi Digital Hub" />
@@ -21,15 +21,15 @@
   <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://saqidigitalhub.com/" />
   <meta property="og:site_name" content="Saqi Digital Hub" />
-  <meta property="og:title" content="Saqi Digital Hub — Affordable Digital Subscriptions Worldwide" />
-  <meta property="og:description" content="Buy affordable Netflix, Spotify Premium, ChatGPT Plus, Canva Pro, CapCut Pro, YouTube Premium, Prime Video &amp; VPN subscriptions worldwide in USD. Instant 5–10 minute WhatsApp delivery via Binance USDT &amp; global payment options." />
+  <meta property="og:title" content="Saqi Digital Hub" />
+  <meta property="og:description" content="Saqi Digital Hub connects you worldwide with affordable streaming, AI, creative, and VPN plans — simple USD pricing, Binance USDT payments, and 5–10 minute WhatsApp activation." />
   <meta property="og:image" content="https://saqidigitalhub.com/logo.png" />
   <meta property="og:image:width" content="512" />
   <meta property="og:image:height" content="512" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://saqidigitalhub.com/logo.png" />
-  <meta name="twitter:title" content="Saqi Digital Hub — Affordable Digital Subscriptions Worldwide" />
-  <meta name="twitter:description" content="Buy affordable Netflix, Spotify Premium, ChatGPT Plus, Canva Pro, CapCut Pro, YouTube Premium, Prime Video &amp; VPN subscriptions worldwide in USD. Instant 5–10 minute WhatsApp delivery via Binance USDT &amp; global payment options." />
+  <meta name="twitter:title" content="Saqi Digital Hub" />
+  <meta name="twitter:description" content="Saqi Digital Hub connects you worldwide with affordable streaming, AI, creative, and VPN plans — simple USD pricing, Binance USDT payments, and 5–10 minute WhatsApp activation." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -671,6 +671,10 @@
         </a>
 
         <!-- Clean Blue 2-Line Minimal Hamburger (1264014 Style) -->
+        <button type="button" id="headerCartBtn" onclick="openCartModal()" title="Your Cart" aria-label="Open Cart" class="relative w-9 h-9 rounded-full bg-zinc-100 hover:bg-zinc-200 text-zinc-900 flex items-center justify-center transition shrink-0">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-[18px] h-[18px]"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span id="cartBadge" class="hidden absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-[#e14158] text-white text-[10px] font-black flex items-center justify-center shadow">0</span>
+        </button>
         <button type="button" id="mobileMenuBtn" class="p-2 rounded-xl hover:bg-zinc-100 flex flex-col justify-center items-center gap-[6px] w-10 h-10" aria-label="Toggle Menu">
           <span class="ham-line ham-top" style="background-color:#0b66c3;width:26px;height:3px;"></span>
           <span class="ham-line ham-mid hidden"></span>
@@ -833,11 +837,6 @@
         </div>
       </div>
 
-      <div class="pt-5 pb-4 border-t border-zinc-200/70 text-center">
-        <div class="text-[11px] font-bold uppercase tracking-wider text-zinc-400 mb-2">Worldwide Subscription Guides</div>
-        <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-xs font-medium text-zinc-600"><a href="netflix-subscription.html" class="hover:text-[#e14158] transition underline-offset-2 hover:underline">Netflix</a> <a href="chatgpt-plus-subscription.html" class="hover:text-[#e14158] transition underline-offset-2 hover:underline">ChatGPT Plus</a> <a href="canva-pro-subscription.html" class="hover:text-[#e14158] transition underline-offset-2 hover:underline">Canva Pro</a> <a href="capcut-pro-subscription.html" class="hover:text-[#e14158] transition underline-offset-2 hover:underline">CapCut Pro</a> <a href="spotify-premium-subscription.html" class="hover:text-[#e14158] transition underline-offset-2 hover:underline">Spotify Premium</a> <a href="youtube-premium-subscription.html" class="hover:text-[#e14158] transition underline-offset-2 hover:underline">YouTube Premium</a> <a href="prime-video-subscription.html" class="hover:text-[#e14158] transition underline-offset-2 hover:underline">Prime Video</a> <a href="expressvpn-subscription.html" class="hover:text-[#e14158] transition underline-offset-2 hover:underline">ExpressVPN</a> <a href="international.html" class="hover:text-[#e14158] transition underline-offset-2 hover:underline font-bold text-[#e14158]">Global (USD)</a> <a href="faq.html" class="hover:text-[#e14158] transition underline-offset-2 hover:underline">FAQ</a></div>
-      </div>
-
       <div class="pt-6 border-t border-zinc-200/80 text-center text-xs text-zinc-500">
         &copy; 2026 Saqi Digital Hub &bull; All Rights Reserved.
       </div>
@@ -846,9 +845,6 @@
 
   <!-- Floating Bottom-Right Quick Actions (Back-to-Top + WhatsApp) -->
   <div class="fixed bottom-4 right-3.5 sm:bottom-5 sm:right-5 z-40 flex flex-col items-end gap-2">
-    <button type="button" id="backToTopBtn" title="Back to Top" aria-label="Back to Top" class="hidden w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-zinc-900/90 backdrop-blur text-white shadow-md hover:bg-black flex items-center justify-center transition">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
-    </button>
     <a href="https://wa.me/923471191229" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="WhatsApp Live Support" class="relative w-12 h-12 sm:w-13 sm:h-13 p-3 sm:p-3.5 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white shadow-xl flex items-center justify-center transition hover:scale-105">
       <span class="absolute -top-0.5 -right-0.5 flex h-3.5 w-3.5">
         <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-200 opacity-80"></span>
@@ -1601,13 +1597,8 @@
                             <span class="text-xs font-bold text-emerald-700 bg-white/85 px-2.5 py-1 rounded-full">Fast Activation</span>
                           </div>
                           <div>
-                            <a href="${waOrderUrl(getPlanWaName(pl), pl.price)}" target="_blank" rel="noopener noreferrer" class="block w-full py-3.5 px-4 rounded-xl btn-3d-black text-sm font-extrabold text-center">
-                              Activate Plan
-                            </a>
+                            <div class="flex gap-2"><a href="${waOrderUrl(getPlanWaName(pl), pl.price)}" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-3 rounded-xl btn-3d-black text-xs sm:text-sm font-extrabold text-center">Activate Plan</a><button type="button" data-cname="${getPlanWaName(pl).replace(/&/g,'&amp;').replace(/"/g,'&quot;')}" data-cprice="${pl.price||0}" onclick="addToCart(this.dataset.cname, this.dataset.cprice)" class="px-3.5 py-3 rounded-xl border border-zinc-300 bg-white hover:bg-zinc-100 text-zinc-900 text-xs font-extrabold whitespace-nowrap transition">+ Cart</button></div>
                           </div>
-                          <p class="text-[11px] text-zinc-500 leading-snug text-center pt-1.5 border-t border-black/5">
-                            Not an official provider. Independent local seller (Shared / Private account).
-                          </p>
                         </div>
                       </div>
                     `).join('')}
@@ -1851,9 +1842,7 @@
                         <span class="text-2xl font-black text-zinc-950">${fmtPrice(cb.price)}</span>
                         <span class="text-xs sm:text-sm font-bold text-zinc-500 line-through decoration-rose-600 decoration-2">${fmtPrice(cb.regular)}</span>
                       </div>
-                      <a href="${waOrderUrl(cb.title + ' — ' + cb.items, cb.price)}" target="_blank" rel="noopener noreferrer" class="block w-full py-3 px-4 rounded-xl btn-3d-black text-xs sm:text-sm font-extrabold text-center">
-                        Activate Plan
-                      </a>
+                      <div class="flex gap-2"><a href="${waOrderUrl(cb.title + ' — ' + cb.items, cb.price)}" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-3 rounded-xl btn-3d-black text-xs sm:text-sm font-extrabold text-center">Activate Plan</a><button type="button" data-cname="${(cb.title + ' — ' + cb.items).replace(/&/g,'&amp;').replace(/"/g,'&quot;')}" data-cprice="${cb.price||0}" onclick="addToCart(this.dataset.cname, this.dataset.cprice)" class="px-3 py-3 rounded-xl border border-zinc-300 bg-white hover:bg-zinc-100 text-zinc-900 text-xs font-extrabold whitespace-nowrap transition">+ Cart</button></div>
                     </div>
                   </div>
                 `).join('')}
@@ -1921,29 +1910,6 @@
           <!-- Trusted Impact Numbers & Easy Local Payments (Relocated Stats + High-Trust Bar) -->
           <section class="bg-gradient-to-b from-[#f8fafc] to-white border-t border-zinc-200 py-16 px-4 sm:px-6 lg:px-8">
             <div class="max-w-5xl mx-auto space-y-10">
-              <div class="text-center space-y-1.5">
-                <p class="text-xs font-black uppercase tracking-widest text-sky-600">Trusted Worldwide</p>
-                <h2 class="text-3xl sm:text-4xl font-black text-zinc-950" style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text',system-ui,sans-serif;letter-spacing:-0.03em;">Numbers That Speak for Us</h2>
-              </div>
-
-              <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-                <div class="stat-3d rounded-3xl p-6 text-center border-t-4 border-t-sky-500">
-                  <p class="text-3xl sm:text-4xl font-black text-zinc-950">10K+</p>
-                  <p class="text-xs sm:text-sm font-bold text-zinc-500 mt-1">Happy Clients</p>
-                </div>
-                <div class="stat-3d rounded-3xl p-6 text-center border-t-4 border-t-emerald-500">
-                  <p class="text-3xl sm:text-4xl font-black text-zinc-950">50K+</p>
-                  <p class="text-xs sm:text-sm font-bold text-zinc-500 mt-1">Completed Orders</p>
-                </div>
-                <div class="stat-3d rounded-3xl p-6 text-center border-t-4 border-t-amber-500">
-                  <p class="text-3xl sm:text-4xl font-black text-zinc-950">85+</p>
-                  <p class="text-xs sm:text-sm font-bold text-zinc-500 mt-1">Digital Services</p>
-                </div>
-                <div class="stat-3d rounded-3xl p-6 text-center border-t-4 border-t-rose-500">
-                  <p class="text-3xl sm:text-4xl font-black text-zinc-950">5–10 Min</p>
-                  <p class="text-xs sm:text-sm font-bold text-zinc-500 mt-1">Instant Delivery</p>
-                </div>
-              </div>
 
               <!-- Seamless Payments & Multi-Month Bundle Savings Strip -->
               <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -2055,11 +2021,8 @@
                         <p class="text-2xl font-black text-zinc-950">${fmtPrice(pl.price)}</p>
                       </div>
                       <div>
-                        <a href="${waOrderUrl(getPlanWaName(pl), pl.price)}" target="_blank" rel="noopener noreferrer" class="block w-full py-3 px-4 rounded-full btn-3d-black text-xs sm:text-sm font-extrabold text-center">
-                          Activate Plan
-                        </a>
+                        <div class="flex gap-2"><a href="${waOrderUrl(getPlanWaName(pl), pl.price)}" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-3 rounded-full btn-3d-black text-xs sm:text-sm font-extrabold text-center">Activate Plan</a><button type="button" data-cname="${getPlanWaName(pl).replace(/&/g,'&amp;').replace(/"/g,'&quot;')}" data-cprice="${pl.price||0}" onclick="addToCart(this.dataset.cname, this.dataset.cprice)" class="px-3.5 py-3 rounded-full border border-zinc-300 bg-white hover:bg-zinc-100 text-zinc-900 text-xs font-extrabold whitespace-nowrap transition">+ Cart</button></div>
                       </div>
-                      <p class="text-[11px] text-zinc-500 leading-snug pt-1.5 border-t border-black/5">Not an official provider. Independent local seller (Shared / Private account).</p>
                     </div>
                   </div>
                 `).join('')}
@@ -2103,7 +2066,7 @@
                       <div class="pt-4 border-t border-zinc-200 space-y-2.5"><div class="space-y-0.5">
                         ${(pl.officialUsd || pl.officialPrice) ? `<p class="text-xs sm:text-sm font-extrabold text-zinc-500 line-through decoration-rose-600 decoration-2">Official ${pl.officialUsd ? (state.currency === 'USD' ? '$' + pl.officialUsd : fmtPrice(Math.round(pl.officialUsd * 278))) : fmtPrice(pl.officialPrice)}</p>` : ''}
                         <p class="text-2xl font-black text-zinc-950">${fmtPrice(pl.price)}</p>
-                      </div><div><a href="${waOrderUrl(getPlanWaName(pl), pl.price)}" target="_blank" rel="noopener noreferrer" class="block w-full py-3 px-4 rounded-full btn-3d-black text-xs sm:text-sm font-extrabold text-center">Activate Plan</a></div></div>
+                      </div><div><div class="flex gap-2"><a href="${waOrderUrl(getPlanWaName(pl), pl.price)}" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-3 rounded-full btn-3d-black text-xs sm:text-sm font-extrabold text-center">Activate Plan</a><button type="button" data-cname="${getPlanWaName(pl).replace(/&/g,'&amp;').replace(/"/g,'&quot;')}" data-cprice="${pl.price||0}" onclick="addToCart(this.dataset.cname, this.dataset.cprice)" class="px-3.5 py-3 rounded-full border border-zinc-300 bg-white hover:bg-zinc-100 text-zinc-900 text-xs font-extrabold whitespace-nowrap transition">+ Cart</button></div></div></div>
                     </div>`).join('')}</div>`
                 : `<p class="text-center text-sm text-zinc-500 py-8">No matching service found for "${state.searchQuery}".</p>`;
             })() : `
@@ -3123,6 +3086,136 @@
     });
 
     render();
+  
+    /* ===== SHOPPING CART (localStorage) ===== */
+    const CART_KEY = 'sdh_cart_v1';
+    function loadCart() {
+      try { const a = JSON.parse(localStorage.getItem(CART_KEY) || '[]'); return Array.isArray(a) ? a : []; }
+      catch(e) { return []; }
+    }
+    function saveCart(arr) {
+      try { localStorage.setItem(CART_KEY, JSON.stringify(arr)); } catch(e) {}
+      updateCartBadge();
+    }
+    function updateCartBadge() {
+      const arr = loadCart();
+      const totalQty = arr.reduce((s, x) => s + (x.qty || 1), 0);
+      const b = document.getElementById('cartBadge');
+      if (b) {
+        b.textContent = String(totalQty);
+        b.classList.toggle('hidden', totalQty === 0);
+      }
+    }
+    function showSdhToast(msg) {
+      const t = document.getElementById('sdhToast');
+      if (!t) return;
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(window._sdhToastT);
+      window._sdhToastT = setTimeout(() => t.classList.add('hidden'), 1800);
+    }
+    function addToCart(name, pkrPrice) {
+      const arr = loadCart();
+      const cleanName = String(name || '').trim();
+      const priceNum = Number(pkrPrice) || 0;
+      const existing = arr.find(x => x.name === cleanName);
+      if (existing) existing.qty = (existing.qty || 1) + 1;
+      else arr.push({ name: cleanName, price: priceNum, qty: 1 });
+      saveCart(arr);
+      showSdhToast('Added to Cart ✓');
+    }
+    function changeCartQty(idx, delta) {
+      const arr = loadCart();
+      if (!arr[idx]) return;
+      arr[idx].qty = (arr[idx].qty || 1) + delta;
+      if (arr[idx].qty <= 0) arr.splice(idx, 1);
+      saveCart(arr);
+      renderCartModal();
+    }
+    function removeCartItem(idx) {
+      const arr = loadCart();
+      arr.splice(idx, 1);
+      saveCart(arr);
+      renderCartModal();
+    }
+    function clearCart() {
+      saveCart([]);
+      renderCartModal();
+    }
+    function fmtCartMoney(pkr) {
+      if (!pkr || pkr <= 0) return 'Ask on WA';
+      return (typeof state !== 'undefined' && state.currency === 'USD')
+        ? '$' + (pkr / 278).toFixed(2)
+        : 'PKR ' + Math.round(pkr).toLocaleString();
+    }
+    function buildCartWaUrl() {
+      const arr = loadCart();
+      let lines = arr.map((x, i) => `${i + 1}. ${x.name} x${x.qty || 1} — ${x.price > 0 ? fmtCartMoney(x.price * (x.qty || 1)) : 'Confirm price'}`);
+      const sub = arr.reduce((s, x) => s + (x.price > 0 ? x.price * (x.qty || 1) : 0), 0);
+      let refNote = '';
+      let net = sub;
+      try {
+        const w = JSON.parse(localStorage.getItem('sdh_ref_wallet_v1') || 'null');
+        if (w && w.balance > 0 && !w.used && sub > 0) {
+          net = Math.max(0, sub - w.balance);
+          refNote = `\nReferral Wallet Bonus: -${fmtCartMoney(w.balance)} (Code: ${w.code || 'SDH-REF'})`;
+        }
+      } catch(e) {}
+      const msg = `Assalam-o-Alaikum, I want to order these items from Saqi Digital Hub:\n\n${lines.join('\n')}${sub > 0 ? `\n\nEstimated Total: ${fmtCartMoney(sub)}${refNote}${refNote ? `\nNet Payable: ${fmtCartMoney(net)}` : ''}` : ''}\n\nPlease confirm availability & payment details.`;
+      return `https://wa.me/923471191229?text=${encodeURIComponent(msg)}`;
+    }
+    function renderCartModal() {
+      const body = document.getElementById('cartItemsBody');
+      const foot = document.getElementById('cartFooterBody');
+      if (!body || !foot) return;
+      const arr = loadCart();
+      if (!arr.length) {
+        body.innerHTML = `<div class="py-10 text-center"><div class="text-3xl mb-2">🛒</div><div class="font-bold text-zinc-900">Your cart is empty</div><div class="text-xs text-zinc-500 mt-1">Tap <strong>+ Cart</strong> on any plan to bundle orders together.</div></div>`;
+        foot.innerHTML = `<button type="button" onclick="closeCartModal()" class="w-full py-3 rounded-xl bg-zinc-900 text-white text-sm font-bold">Browse Plans</button>`;
+        return;
+      }
+      body.innerHTML = arr.map((x, idx) => `
+        <div class="flex items-center gap-3 p-3 rounded-2xl bg-white border border-zinc-200/80">
+          <div class="flex-1 min-w-0">
+            <div class="text-sm font-bold text-zinc-900 truncate">${String(x.name).replace(/</g,'&lt;')}</div>
+            <div class="text-xs font-semibold text-[#e14158] mt-0.5">${fmtCartMoney(x.price)} ${x.price > 0 ? 'each' : ''}</div>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button type="button" onclick="changeCartQty(${idx}, -1)" class="w-7 h-7 rounded-full bg-zinc-100 hover:bg-zinc-200 font-bold text-zinc-800">&minus;</button>
+            <span class="w-6 text-center text-xs font-extrabold">${x.qty || 1}</span>
+            <button type="button" onclick="changeCartQty(${idx}, 1)" class="w-7 h-7 rounded-full bg-zinc-100 hover:bg-zinc-200 font-bold text-zinc-800">+</button>
+            <button type="button" onclick="removeCartItem(${idx})" aria-label="Remove" class="w-7 h-7 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-600 font-bold ml-1">&times;</button>
+          </div>
+        </div>
+      `).join('');
+      const sub = arr.reduce((s, x) => s + (x.price > 0 ? x.price * (x.qty || 1) : 0), 0);
+      foot.innerHTML = `
+        <div class="flex items-center justify-between text-sm">
+          <span class="text-zinc-500 font-medium">Estimated Total</span>
+          <span class="font-black text-zinc-900 text-base">${sub > 0 ? fmtCartMoney(sub) : 'Confirm on WA'}</span>
+        </div>
+        <div class="flex gap-2">
+          <button type="button" onclick="clearCart()" class="px-3.5 py-3 rounded-xl border border-zinc-200 text-xs font-bold text-zinc-600 hover:bg-zinc-50">Clear</button>
+          <a href="${buildCartWaUrl()}" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-extrabold text-center shadow-sm">Checkout on WhatsApp</a>
+        </div>
+      `;
+    }
+    function openCartModal() {
+      const m = document.getElementById('cartModal');
+      if (!m) return;
+      renderCartModal();
+      m.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeCartModal() {
+      const m = document.getElementById('cartModal');
+      if (!m) return;
+      m.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('DOMContentLoaded', updateCartBadge);
+    setTimeout(updateCartBadge, 150);
+
   </script>
 
   <!-- Referral Wallet Modal (PKR 100 Browser Bonus) -->
@@ -3163,6 +3256,24 @@
       </div>
     </div>
   </div>
+
+
+  <!-- Shopping Cart Modal -->
+  <div id="cartModal" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/45 backdrop-blur-xs p-0 sm:p-4" onclick="if(event.target===this) closeCartModal()">
+    <div class="w-full sm:max-w-md bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-zinc-200 max-h-[85vh] flex flex-col overflow-hidden">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-zinc-100">
+        <div>
+          <h3 class="text-lg font-extrabold text-zinc-900 leading-tight">Your Cart</h3>
+          <p class="text-xs text-zinc-500">Order multiple plans together on WhatsApp</p>
+        </div>
+        <button type="button" onclick="closeCartModal()" aria-label="Close Cart" class="w-9 h-9 rounded-full bg-zinc-100 hover:bg-zinc-200 text-zinc-700 font-bold text-lg flex items-center justify-center transition">&times;</button>
+      </div>
+      <div id="cartItemsBody" class="p-4 overflow-y-auto flex-1 space-y-2.5 bg-[#faf9f6]"></div>
+      <div id="cartFooterBody" class="p-4 border-t border-zinc-100 bg-white space-y-3"></div>
+    </div>
+  </div>
+  <!-- Toast -->
+  <div id="sdhToast" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-[60] px-4 py-2 rounded-full bg-zinc-900 text-white text-xs font-bold shadow-lg whitespace-nowrap"></div>
 
 </body>
 </html>
